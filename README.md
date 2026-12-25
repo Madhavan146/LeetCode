@@ -248,4 +248,8 @@
 |  |
 | ------- |
 | [1603-running-sum-of-1d-array](https://github.com/Madhavan146/LeetCode/tree/master/1603-running-sum-of-1d-array) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Madhavan146/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
